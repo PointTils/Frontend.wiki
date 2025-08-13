@@ -39,33 +39,33 @@ refactor: change the markup
 Ou seja, "If applied, this commit will change the markup"
 
 ### Type: Quais são os tipos de commit
-O type é responsável por nos dizer qual o tipo de alteração ou iteração está sendo feita, das regras da convenção, temos os seguintes tipos:
+O _type_ é responsável por nos dizer qual o tipo de alteração ou iteração está sendo feita, das regras da convenção, temos os seguintes tipos:
 
-- **feat**: indica o desenvolvimento de uma nova feature ao projeto. 
+- `feat`: indica o desenvolvimento de uma nova feature ao projeto. 
    Exemplo: Acréscimo de um serviço, funcionalidade, endpoint, etc.
-- **fix**: utilizado quando há correção de erros que estão gerando bugs no sistema.
+- `fix`: utilizado quando há correção de erros que estão gerando bugs no sistema.
    Exemplo: Aplicar tratativa para uma função que não está tendo o comportamento esperado e retornando erro.
-- **refactor**: usado quando houver uma refatoração de código que não tenha qualquer tipo de impacto na lógica/regras de negócio do sistema. 
+- `refactor`: usado quando houver uma refatoração de código que não tenha qualquer tipo de impacto na lógica/regras de negócio do sistema. 
    Exemplo: Mudanças de código após um code review
-- **style**: empregado quando há mudanças de formatação e estilo do código que não alteram o sistema de nenhuma forma.
+- `style`: empregado quando há mudanças de formatação e estilo do código que não alteram o sistema de nenhuma forma.
     Exemplo: Mudar o style-guide, mudar de convenção lint, arrumar indentações, remover espaços em brancos, remover comentários, etc..
-- **chore**: indica mudanças no projeto que não afetem o sistema ou arquivos de testes. São mudanças de desenvolvimento.
+- `chore`: indica mudanças no projeto que não afetem o sistema ou arquivos de testes. São mudanças de desenvolvimento.
    Exemplo: Mudar regras do eslint, adicionar prettier, adicionar mais extensões de arquivos ao .gitignore
-- **docs**: usado quando há mudanças na documentação do projeto.
+- `docs`: usado quando há mudanças na documentação do projeto.
    Exemplo: adicionar informações na documentação da API, mudar o README, etc.
-- **build**: utilizada para indicar mudanças que afetam o processo de build do projeto ou dependências externas.
+- `build`: utilizada para indicar mudanças que afetam o processo de build do projeto ou dependências externas.
    Exemplo: Gulp, adicionar/remover dependências do npm, etc.
-- **perf**: indica uma alteração que melhorou a performance do sistema.
+- `perf`: indica uma alteração que melhorou a performance do sistema.
    Exemplo: alterar ForEach por while, melhorar a query ao banco, etc.
-- **ci**: utilizada para mudanças nos arquivos de configuração de CI.
+- `ci`: utilizada para mudanças nos arquivos de configuração de CI.
    Exemplo: Circle, Travis, BrowserStack, etc.
-- **revert**: indica a reverão de um commit anterior.
-- **test**: indica qualquer tipo de criação ou alteração de códigos de teste.
+- `revert`: indica a reverão de um commit anterior.
+- `test`: indica qualquer tipo de criação ou alteração de códigos de teste.
    Exemplo: Criação de testes unitários.
 
 #### Observações
 - Só pode ser utilizado um _type_ por commit;
-- A diferença entre build e chore pode ser um tanto quanto sutil e pode gerar confusão, por isso devemos ficar atentos quanto ao tipo correto. No caso do Node.js por exemplo, podemos pensar que quando há uma adição/alteração de certa dependência de desenvolvimento presente em devDependencies, utilizamos o chore. Já para alterações/adições de dependências comuns aos projeto, e que haja impacto direto e real sobre o sistema, utilizamos o build.
+- A diferença entre `build` e `chore` pode ser um tanto quanto sutil e pode gerar confusão, por isso devemos ficar atentos quanto ao tipo correto. No caso do Node.js por exemplo, podemos pensar que quando há uma adição/alteração de certa dependência de desenvolvimento presente em devDependencies, utilizamos o chore. Já para alterações/adições de dependências comuns aos projeto, e que haja impacto direto e real sobre o sistema, utilizamos o build.
 
 ### Scope: contextualizando o commit
 Em repositórios enormes, como monorepos, ou projetos com várias features e mudanças paralelas, não fica bastante claro até onde a mudança que irá chegar pode alterar. Para isso, podemos utilizar o _escopo(scope)_ do commit.
