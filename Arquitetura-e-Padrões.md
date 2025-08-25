@@ -20,6 +20,11 @@ Diante disso, os pacotes do projeto estão divididos da forma abaixo:
 
 Com intuito de manter legibilidade e consistência no código a seguir estão algumas padronizações definidas.
 
+### Tipagem TypeScript
+- Sempre defina interfaces para props dos componentes
+- Use tipos específicos ao invés de `any`
+- Utilize `React.ComponentProps` para herdar props de componentes nativos
+
 ### Nomenclatura de funções e variáveis
 
 Funções do projeto devem ser nomeadas em inglês e seguir o padrão **camelCase**, ou seja, devem iniciar com letra maiúscula e cada palavra ou abreviatura no meio da frase também deve iniciar com letra maiúscula. Por exemplo:
@@ -44,7 +49,7 @@ Arquivos de telas do projeto devem ser nomeadas em inglês e seguir o padrão **
 
 | arquivo | função |
 |---------|--------|
-| history.tsx | HistoryScreen() |
+| history.tsx | HistoryScreen() 
 
 ### Documentação de componentes e telas
 
