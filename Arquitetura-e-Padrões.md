@@ -45,11 +45,12 @@ Componentes do projeto devem ser nomeadas em inglês e seguir o padrão **Pascal
 
 ### Nomenclatura de telas
 
-Arquivos de telas do projeto devem ser nomeadas em inglês e seguir o padrão **snake_case**, ou seja, devem iniciar com letra minúscula e cada palavra devem ser separadas por _. Além disso, a função de retorno da tela deve seguir o padrão **PascalCase**: `{O que é a tela?}Screen.tsx`. Por exemplo:
+Arquivos de telas do projeto devem ser nomeadas em inglês e seguir o padrão **snake_case**, ou seja, devem iniciar com letra minúscula e cada palavra devem ser separadas por -. Além disso, a função de retorno da tela deve seguir o padrão **PascalCase**: `{O que é a tela?}Screen.tsx`. Por exemplo:
 
 | arquivo | função |
 |---------|--------|
 | history.tsx | HistoryScreen() 
+| forgot-password.tsx | ForgotPasswordScreen() |
 
 ### Documentação de componentes e telas
 
