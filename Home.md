@@ -2,6 +2,7 @@
 - [Arquitetura e Padrões](https://github.com/PointTils/Frontend/wiki/Arquitetura-e-Padr%C3%B5es)
 - [Fluxo de trabalho e Git](https://github.com/PointTils/Frontend/wiki/Fluxo-de-trabalho-e-Git)
 - [Gerando artefafos APK](https://github.com/PointTils/Frontend/wiki/Gerando-artefafos-.APK)
+- [Integração](https://github.com/PointTils/Frontend/wiki/Integra%C3%A7%C3%A3o)
 - [Pull Requests](https://github.com/PointTils/Frontend/wiki/Pull-Requests)
 - [Tutoriais](https://github.com/PointTils/Frontend/wiki/Tutoriais)
 
