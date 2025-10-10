@@ -57,6 +57,8 @@ No **.env** do frontend, substitua `<ip_address>` pelo IP obtido no passo 1.
 
 - Emular no Android Studio, às vezes, requer usar `10.0.2.2` no lugar de `localhost`.
 
+---
+
 # Conexão com AWS
 
 ## 1. Atualizar a URL da API no .env
