@@ -20,4 +20,4 @@ Após o download do APK gerado e as variáveis de ambiente definidas, no seu des
 ```bash
 npm run start
 ```
-Com o servidor executando, abra o APK e o servidor deve aparecer na listado na tela principal para acesso.
+Com o servidor executando, abra o APK instalado e o servidor deve aparecer listado na tela principal para acesso, caso contrário, basta ler o QR Code apresentado no terminal da IDE.
