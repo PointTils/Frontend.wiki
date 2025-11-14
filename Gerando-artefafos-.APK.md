@@ -1,4 +1,4 @@
-## Builds com EAS (local)
+## Builds com EAS (CLI)
 
 ### 1. Inicialize o build
 
